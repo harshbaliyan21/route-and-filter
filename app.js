@@ -3,11 +3,11 @@ const app=express();
 
 app.use(express.json());
 
-const usersRouter=require('./routes/users');
-const ordersRouter=require('./routes/orders');
 
-app.use('/users', usersRouter);
-app.use('/orders', ordersRouter);
+const ordersRouter=require('./routes/books');
+
+
+app.use('/books', ordersRouter);
 
 app.listen(3000,()=>{
 	console.log('Server is running on http://localhost:3000');
